@@ -67,6 +67,7 @@ export default defineConfig(({ mode }) => {
 			allowedHosts: [
 				'sb-qtf0l8z07l16.vercel.run',
 				'sb-74qfkh5g6d6s.vercel.run',
+				'sb-3b6uwscelpu1.vercel.run',
 			],
 		},
 		plugins: [react(), providerDevApi(getApiKeys)],
