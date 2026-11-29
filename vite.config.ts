@@ -64,6 +64,7 @@ export default defineConfig(({ mode }) => {
 
 	return {
 		server: {
+			host: '0.0.0.0',
 			allowedHosts: ['.vercel.run'],
 		},
 		plugins: [react(), providerDevApi(getApiKeys)],
