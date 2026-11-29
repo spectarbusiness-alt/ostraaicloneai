@@ -62,9 +62,15 @@ export default defineConfig(({ mode }) => {
 		};
 	};
 
+	const inV0Workspace = Boolean(process.env.V0_WORKSPACE_ROOT);
+
 	return {
 		server: {
-			allowedHosts: ['sb-qtf0l8z07l16.vercel.run'],
+			host: '0.0.0.0',
+			port: 5173,
+			strictPort: true,
+			allowedHosts: ['.vercel.run'],
+			hmr: inV0Workspace ? { clientPort: 443 } : undefined,
 		},
 		plugins: [react(), providerDevApi(getApiKeys)],
 		resolve: {
